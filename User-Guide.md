@@ -6,4 +6,4 @@ Deaffrey tracks the amount of time a user spends deafened in the server. It stor
 
 ![Deafen leaderboard](https://i.imgur.com/UZcKI20.png)
 
-Variations for this command, such as 'lb' and 'board' will also give the leaderboard, which is case-insensitive.
+Variations for this command, such as 'lb' and 'board' will also give the leaderboard, all of which is case-insensitive.
