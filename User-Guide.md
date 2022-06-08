@@ -4,6 +4,6 @@ Deaffrey tracks the amount of time a user spends deafened in the server. It stor
 # The Long List of Commands
 `leaderboard` - this will print the Deafen Leaderboard to the chat; A user's name and their time spent deafened (ordered by time)
 
-![Deafen leaderboard](https://i.imgur.com/inh9DcU.png)
+![Deafen leaderboard](https://i.imgur.com/UZcKI20.png)
 
-Variations for this command, such as 'lb' and 'board' are a WIP
+Variations for this command, such as 'lb' and 'board' will also give the leaderboard, which is case-insensitive.
